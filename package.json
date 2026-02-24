@@ -1,0 +1,1 @@
+{"name": "iss-cli", "version": "0.1.0", "description": "CLI for ISS location tracking", "bin": {"iss": "./iss.js"}, "main": "iss.js", "scripts": {"start": "node iss.js"}, "keywords": ["iss", "space", "station", "tracker", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
